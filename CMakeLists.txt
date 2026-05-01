@@ -7,16 +7,17 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 # Generate compile_commands.json for clangd / LSP, copy to source directory
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
-
-if (CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
-    add_custom_target(
-        CopyCompileCommands ALL
-        COMMAND ${CMAKE_COMMAND} -E copy_if_different
-            ${CMAKE_BINARY_DIR}/compile_commands.json
-            ${CMAKE_SOURCE_DIR}/compile_commands.json
-        DEPENDS ${CMAKE_BINARY_DIR}/compile_commands.json
-        COMMENT "Copy compile_commands.json to the project source directory."
-    )
+if (NOT CMAKE_GENERATOR MATCHES "Visual Studio")
+    if (CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+        add_custom_target(
+            CopyCompileCommands ALL
+            COMMAND ${CMAKE_COMMAND} -E copy_if_different
+                ${CMAKE_BINARY_DIR}/compile_commands.json
+                ${CMAKE_SOURCE_DIR}/compile_commands.json
+            DEPENDS ${CMAKE_BINARY_DIR}/compile_commands.json
+            COMMENT "Copy compile_commands.json to the project source directory."
+        )
+    endif()
 endif()
 
 # Use GNU install directories (lib, bin, include)
