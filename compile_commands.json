@@ -1,0 +1,56 @@
+[
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_generate.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_generate.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_generate.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_generate.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_hash.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_hash.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_hash.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_hash.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_v1.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_v1.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_v1.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_v1.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_v3.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_v3.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_v3.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_v3.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_v4.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_v4.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_v4.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_v4.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid.dir\\src\\uuid_v5.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\src\\uuid_v5.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/src/uuid_v5.cpp",
+  "output": "CMakeFiles/uuid.dir/src/uuid_v5.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid_test.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid_test.dir\\tests\\uuid_test.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\tests\\uuid_test.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/tests/uuid_test.cpp",
+  "output": "CMakeFiles/uuid_test.dir/tests/uuid_test.cpp.obj"
+},
+{
+  "directory": "D:/Projects/reusable-classes-design/UUID-GitHub/build/mingw/debug",
+  "command": "D:\\Scoop\\apps\\mingw\\current\\bin\\c++.exe  @CMakeFiles/uuid_cli.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uuid_cli.dir\\app\\main.cpp.obj -c D:\\Projects\\reusable-classes-design\\UUID-GitHub\\app\\main.cpp",
+  "file": "D:/Projects/reusable-classes-design/UUID-GitHub/app/main.cpp",
+  "output": "CMakeFiles/uuid_cli.dir/app/main.cpp.obj"
+}
+]

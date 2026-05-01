@@ -1,0 +1,25 @@
+# Build output
+build/
+
+# Install output
+install/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+.cache/
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Editor temp files
+*~
+*.swp
+*.swo
